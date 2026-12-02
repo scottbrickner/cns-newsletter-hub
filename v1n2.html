@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vol. 1 · No. 2 — August 2026 — Connecting Nurses Systemwide</title>
+<meta name="description" content="Vol. 1 · No. 2 — August 2026 — archived edition of Connecting Nurses Systemwide, the ambulatory oncology nursing newsletter of USC Norris." />
+<style>
+  :root{
+    --berry:#7A1550;      /* deep raspberry background */
+    --berry-deep:#5E0F3E;
+    --magenta:#E91E8C;    /* bright accent */
+    --navy:#15294F;       /* content card / dark panels */
+    --navy-soft:#1E3665;
+    --gold:#FFCC2E;       /* accent word / highlights */
+    --blush:#FBE3EF;      /* pink accent cards */
+    --blush-ink:#A3186A;
+    --ink:#20242C;        /* body text */
+    --ink-soft:#55606F;
+    --paper:#FFFFFF;
+    --wash:#F6EEF3;       /* page behind cards */
+    --rule:#E7D7E1;
+    --radius:14px;
+    --shadow:0 2px 10px rgba(32,16,32,.08);
+    --maxw:1080px;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{font-family:var(--font);color:var(--ink);background:var(--wash);line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:var(--blush-ink);text-underline-offset:2px}
+  img{max-width:100%;display:block}
+
+  /* ---------- Masthead ---------- */
+  header.mast{background:linear-gradient(135deg,var(--berry) 0%,var(--berry-deep) 60%,var(--navy) 100%);color:#fff;padding:8px 20px 0}
+  .mast-inner{max-width:var(--maxw);margin:0 auto}
+  .brandline{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#F4C9DF;font-weight:700}
+  .mast h1{margin:.15em 0 .05em;font-size:clamp(26px,5.2vw,44px);font-weight:800;letter-spacing:.01em;line-height:1.04}
+  .mast h1 .c,.mast h1 .n,.mast h1 .s{color:var(--gold)}
+  .mast .sub{font-size:13px;color:#E7B9D4;margin-bottom:14px;font-weight:600}
+
+  /* ---------- Tabs ---------- */
+  nav.tabs{max-width:var(--maxw);margin:0 auto;display:flex;gap:4px;flex-wrap:wrap}
+  nav.tabs a{appearance:none;border:0;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;
+    padding:11px 20px;border-radius:12px 12px 0 0;font-weight:700;font-size:14px;letter-spacing:.02em;cursor:pointer;transition:background .15s}
+  nav.tabs a:hover{background:rgba(255,255,255,.22)}
+  nav.tabs a.active{background:var(--wash);color:var(--berry)}
+
+  main{max-width:var(--maxw);margin:0 auto;padding:22px 16px 60px}
+
+  /* ---------- Generic cards & sections ---------- */
+  .issue-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px 16px;margin:6px 0 18px;padding-bottom:14px;border-bottom:3px solid var(--magenta)}
+  .issue-head .vol{background:var(--magenta);color:#fff;font-weight:800;font-size:12px;letter-spacing:.08em;padding:4px 10px;border-radius:999px;text-transform:uppercase}
+  .issue-head h2{margin:0;font-size:clamp(20px,3.6vw,28px);font-weight:800;color:var(--berry)}
+  .issue-head .date{color:var(--ink-soft);font-weight:600;font-size:14px}
+  .genially-link{margin-left:auto}
+  .btn{display:inline-block;background:var(--navy);color:#fff !important;text-decoration:none;font-weight:700;font-size:13px;padding:9px 16px;border-radius:10px;border:0;cursor:pointer}
+  .btn.gold{background:var(--gold);color:var(--navy) !important}
+  .btn.ghost{background:transparent;color:var(--navy) !important;border:1.5px solid var(--navy)}
+  .btn:hover{filter:brightness(1.07)}
+
+  section.block{background:var(--paper);border:1px solid var(--rule);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px;margin:0 0 18px}
+  section.block > .kicker{font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--magenta);margin:0 0 2px}
+  section.block > h3{margin:.1em 0 .5em;font-size:20px;color:var(--berry);font-weight:800}
+  section.block h4{margin:1em 0 .3em;font-size:15px;color:var(--navy);font-weight:800}
+  section.block p{margin:.5em 0}
+  .byline{font-size:13px;color:var(--ink-soft);font-style:italic;margin:.2em 0 .6em}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  @media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}}
+
+  /* accent sub-cards */
+  .navycard{background:var(--navy);color:#fff;border-radius:12px;padding:16px 18px}
+  .navycard h4{color:#fff !important}
+  .navycard a{color:#BFE0FF}
+  .blushcard{background:var(--blush);border-left:5px solid var(--magenta);border-radius:10px;padding:14px 16px}
+  .blushcard .lbl{font-weight:800;color:var(--blush-ink);text-transform:uppercase;font-size:12px;letter-spacing:.08em}
+  .keypoint{background:#FFF6DB;border-left:5px solid var(--gold);border-radius:10px;padding:14px 16px}
+  .keypoint .lbl{font-weight:800;color:#8A6A00;text-transform:uppercase;font-size:12px;letter-spacing:.08em}
+
+  /* quotes */
+  .quote{background:var(--navy);color:#fff;border-radius:12px;padding:16px 18px;position:relative}
+  .quote .age{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.03em;margin-bottom:6px}
+  .quote p{margin:0;font-style:italic}
+
+  /* figure slot */
+  .figslot{border:2px dashed var(--rule);border-radius:10px;background:#FAF5F8;padding:18px;text-align:center;color:var(--ink-soft);font-size:13px}
+  .figslot b{color:var(--navy)}
+  figure.fig{margin:14px 0;border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:#fff}
+  figure.fig img{width:100%;height:auto;display:block}
+  figure.fig figcaption{font-size:12px;color:var(--ink-soft);padding:8px 12px;background:#FAF5F8;border-top:1px solid var(--rule)}
+  figure.fig.small{max-width:340px}
+  .figrow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+  @media(max-width:760px){.figrow{grid-template-columns:1fr}}
+  .mast-grid{display:flex;align-items:flex-end;justify-content:space-between;gap:18px}
+  .mast-text{flex:1;min-width:260px;padding:6px 0 14px}
+  .crew{display:flex;align-items:flex-end;flex:0 0 auto}
+  .crew img{height:132px;width:auto;margin-left:-18px;filter:drop-shadow(0 5px 9px rgba(0,0,0,.28))}
+  @media(max-width:720px){.crew{display:none}}
+  .sig{display:flex;align-items:center;gap:12px;margin-top:12px}
+  .sig img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:center top;border:2px solid var(--magenta)}
+  .sig .nm{font-size:13px;color:var(--ink-soft);font-style:italic;line-height:1.4}
+
+  /* poll CTA */
+  .poll{display:flex;flex-wrap:wrap;align-items:center;gap:12px;background:linear-gradient(90deg,var(--navy),var(--navy-soft));color:#fff;border-radius:12px;padding:16px 18px}
+  .poll .q{font-weight:700;flex:1;min-width:220px}
+  .poll .q small{display:block;color:#BFD0EC;font-weight:500;font-size:12px;margin-top:3px}
+
+  /* interactive one-tap polls (POST to Power Automate) */
+  .pollx{background:linear-gradient(90deg,var(--navy),var(--navy-soft));color:#fff;border-radius:12px;padding:16px 18px;margin-top:16px}
+  .pollx .pq{font-weight:700;margin-bottom:10px}
+  .pollx .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .pollx .opts button{background:rgba(255,255,255,.14);color:#fff;border:1.5px solid rgba(255,255,255,.32);border-radius:999px;padding:9px 16px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit;transition:background .15s}
+  .pollx .opts button:hover:not(:disabled){background:var(--magenta);border-color:var(--magenta)}
+  .pollx .opts button:disabled{cursor:default;opacity:.75}
+  .pollx .res{margin-top:12px;display:none}
+  .pollx .res.show{display:block}
+  .pollx .bar{margin:7px 0}
+  .pollx .bar .lab{font-size:12px;display:flex;justify-content:space-between;margin-bottom:3px;color:#DCE7FA;font-weight:600}
+  .pollx .bar .track{background:rgba(255,255,255,.16);border-radius:999px;height:10px;overflow:hidden}
+  .pollx .bar .fill{background:var(--gold);height:100%;border-radius:999px;width:0;transition:width .6s ease}
+  .pollx .msg{font-size:12px;color:#BFD0EC;margin-top:10px}
+  .pollx .msg a{color:#BFE0FF}
+  details.acc{border:1px solid var(--rule);border-radius:10px;margin:8px 0;overflow:hidden;background:#fff}
+  details.acc>summary{cursor:pointer;list-style:none;padding:11px 14px;font-weight:700;color:var(--navy);background:#FAF5F8;font-size:14px}
+  details.acc>summary::-webkit-details-marker{display:none}
+  details.acc>summary::before{content:"\25B8  ";color:var(--magenta)}
+  details.acc[open]>summary::before{content:"\25BE  "}
+  details.acc .body{padding:4px 16px 12px}
+  details.acc ul{margin:.4em 0;padding-left:1.1em;font-size:13.5px}
+  details.acc li{margin:.25em 0}
+  .dose-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+  @media(max-width:620px){.dose-grid{grid-template-columns:1fr}}
+  .dose{border-radius:12px;padding:16px 18px;color:#fff}
+  .dose.hi{background:linear-gradient(135deg,#7A1550,#B81C6E)}
+  .dose.lo{background:linear-gradient(135deg,#15294F,#26467F)}
+  .dose .eff{margin-top:6px;font-size:16px;font-weight:800;color:var(--gold)}
+  .dose .lbl{font-size:12px;letter-spacing:.07em;text-transform:uppercase;opacity:.9;font-weight:700}
+  .statrow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px 0}
+  @media(max-width:700px){.statrow{grid-template-columns:1fr 1fr}}
+  .stat{background:#fff;border:1px solid var(--rule);border-left:5px solid var(--magenta);border-radius:10px;padding:12px 14px}
+  .stat .n{font-size:24px;font-weight:800;color:var(--berry);line-height:1}
+  .stat .c{font-size:12px;color:var(--ink-soft);margin-top:5px}
+  .studycard{background:#fff;border:1px solid var(--rule);border-radius:12px;padding:14px 16px;margin:10px 0}
+  .studycard .src{font-weight:800;color:var(--navy);font-size:14px}
+  .studycard .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+  .studycard .pill{background:var(--blush);color:var(--blush-ink);font-weight:700;font-size:13px;border-radius:999px;padding:5px 12px}
+  .yt{display:inline-flex;align-items:center;gap:7px;background:#CC0000;color:#fff !important;text-decoration:none;font-weight:700;font-size:13px;padding:8px 14px;border-radius:8px;margin-top:8px}
+  .doi{display:inline-block;margin-top:8px;font-size:12px;font-weight:700}
+  .hoverwrap{position:relative;cursor:help}
+  .hoverwrap .hovertext{position:absolute;inset:0;background:rgba(21,41,79,.9);color:#fff;opacity:0;transition:opacity .25s;display:flex;flex-direction:column;justify-content:center;padding:20px;font-size:14px;line-height:1.5;pointer-events:none}
+  .hoverwrap .hovertext strong{color:var(--gold);font-size:16px;display:block;margin-bottom:8px}
+  .hoverwrap:hover .hovertext,.hoverwrap:focus-within .hovertext{opacity:1}
+  .hoverwrap .hint{position:absolute;top:8px;right:10px;background:rgba(255,255,255,.9);color:var(--navy);font-size:11px;font-weight:700;border-radius:999px;padding:2px 9px}
+  .hoverwrap:hover .hint,.hoverwrap:focus-within .hint{display:none}
+  figure.fig img{cursor:zoom-in}
+  #lb{position:fixed;inset:0;background:rgba(10,6,14,.92);display:none;align-items:center;justify-content:center;z-index:99;padding:24px}
+  #lb.show{display:flex}
+  #lb img{max-width:96vw;max-height:92vh;width:auto;border-radius:6px;cursor:zoom-out;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+  #lb .x{position:absolute;top:14px;right:22px;color:#fff;font-size:30px;font-weight:700;cursor:pointer;line-height:1}
+  .melhero{flex:0 0 auto;align-self:flex-end}
+  .melhero img{height:250px;width:auto;display:block;align-self:flex-end;filter:drop-shadow(0 7px 14px rgba(0,0,0,.35))}
+  @media(max-width:720px){.melhero{display:none}}
+  main section.block{position:relative}
+  .issue-head{position:relative}
+  .mel-peek{position:absolute;z-index:3;pointer-events:none}
+  .mel-peek img{height:100%;width:auto;display:block;filter:drop-shadow(0 4px 9px rgba(0,0,0,.22))}
+  .mp-point{height:104px;bottom:84px;right:18px}
+  .mp-lean{height:124px;bottom:14px;right:12px}
+  .mp-cross{height:132px;bottom:14px;right:12px}
+  @media(max-width:900px){.mel-peek{display:none}}
+  #view-archive,#view-submit{position:relative}
+  .crew-peek{position:absolute;z-index:3;pointer-events:none}
+  .crew-peek img{height:100%;width:auto;display:block;filter:drop-shadow(0 4px 9px rgba(0,0,0,.22))}
+  @media(max-width:900px){.crew-peek{display:none}}
+  .cr-pointup{height:150px;top:46px;right:-6px}
+  .cr-thumbs{height:150px;bottom:48px;right:-18px}
+  .cr-gesture{height:146px;bottom:6px;right:-18px}
+  .quiz .q{font-weight:700;margin-bottom:10px}
+  .quiz .opts{display:flex;flex-direction:column;gap:8px}
+  .quiz .opts button{text-align:left;background:#fff;border:1.5px solid var(--rule);border-radius:10px;padding:11px 14px;font-size:14px;font-family:inherit;cursor:pointer;transition:.15s;color:var(--ink)}
+  .quiz .opts button:hover:not(:disabled){border-color:var(--magenta);background:var(--blush)}
+  .quiz .opts button:disabled{cursor:default}
+  .quiz .opts button.correct{background:#E8F5EE;border-color:#2D8F5F;color:#15603a;font-weight:700}
+  .quiz .opts button.wrong{background:#FBE7EB;border-color:#C8102E;color:#8a0f22}
+  .quiz .opts button .mk{float:right;font-weight:800}
+  .quiz .rationale{display:none;margin-top:12px;background:#FFF6DB;border-left:5px solid var(--gold);border-radius:10px;padding:14px 16px;font-size:14px;color:var(--ink)}
+  .quiz .rationale.show{display:block}
+  .quiz .rationale .cite{display:block;font-size:12px;color:var(--ink-soft);margin-top:8px}
+  .quiz .verdict{font-weight:800;margin-bottom:6px}
+  .quiz .verdict.ok{color:#2D8F5F}
+  .quiz .verdict.no{color:#C8102E}
+  .study-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:10px 0}
+  @media(max-width:700px){.study-grid{grid-template-columns:1fr}}
+  .study2{background:#fff;border:1px solid var(--rule);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+  .study2-head{background:var(--navy);color:#fff;font-weight:700;font-size:13px;padding:10px 14px}
+  .study2-head .badge{background:var(--gold);color:var(--navy);font-size:10px;font-weight:800;padding:2px 7px;border-radius:4px;margin-right:8px;letter-spacing:.06em}
+  .study2-body{display:flex;gap:10px;padding:16px 14px}
+  .study2-body>div{flex:1;text-align:center}
+  .study2 .bignum{font-size:30px;font-weight:800;color:var(--magenta);line-height:1}
+  .study2 .lbl{font-size:11.5px;color:var(--ink-soft);margin-top:5px;text-transform:uppercase;letter-spacing:.03em}
+  .study2-note{padding:0 14px 12px;font-size:12px;color:var(--ink-soft);font-style:italic}
+  .bolt{display:grid;grid-template-columns:1.05fr .95fr;gap:16px;margin:14px 0}
+  @media(max-width:760px){.bolt{grid-template-columns:1fr}}
+  .bolt-collage{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:6px}
+  .bolt-collage img{width:100%;height:100%;min-height:130px;object-fit:cover;border-radius:8px;display:block;cursor:zoom-in}
+  .bolt-collage .tall{grid-row:1 / span 2}
+  .bolt-callout{background:linear-gradient(135deg,var(--navy),#26467F);color:#fff;border-radius:12px;padding:18px 20px;display:flex;flex-direction:column;justify-content:center}
+  .bolt-callout .eyebrow{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+  .bolt-callout h4{color:#fff !important;margin:.3em 0 .4em;font-size:19px}
+  .bolt-callout p{font-size:14px;margin:.3em 0}
+  .bolt-callout .credit{font-size:11px;opacity:.7;margin-top:8px}
+  li.tip{position:relative}
+  li.tip .tip-badge{display:inline-block;background:var(--gold);color:var(--navy);font-size:10px;font-weight:800;border-radius:999px;padding:1px 8px;margin-left:4px;cursor:help;vertical-align:middle}
+  li.tip .tip-pop{position:absolute;left:0;bottom:100%;margin-bottom:8px;width:270px;max-width:80vw;background:#fff;border:1px solid var(--rule);border-radius:8px;padding:6px;box-shadow:0 10px 28px rgba(0,0,0,.35);opacity:0;visibility:hidden;transition:.2s;z-index:30}
+  li.tip .tip-pop img{width:100%;border-radius:5px;display:block}
+  li.tip .tip-pop cap,li.tip .tip-pop .cap{display:block;font-size:11px;color:var(--ink-soft);padding:5px 4px 2px}
+  li.tip:hover .tip-pop,li.tip:focus-within .tip-pop{opacity:1;visibility:visible}
+
+  /* references accordion */
+  details.refs{margin-top:8px;border-top:1px dashed var(--rule);padding-top:10px}
+  details.refs summary{cursor:pointer;font-weight:700;color:var(--navy);font-size:14px}
+  details.refs ol{font-size:12.5px;color:var(--ink-soft);line-height:1.5;margin:.6em 0;padding-left:1.3em}
+  details.refs li{margin:.35em 0}
+
+  /* ---------- Archive ---------- */
+  .arch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+  .arch-card{background:var(--paper);border:1px solid var(--rule);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .arch-cover{height:120px;background:linear-gradient(135deg,var(--berry),var(--navy));color:#fff;display:flex;flex-direction:column;justify-content:center;padding:16px;position:relative}
+  .arch-cover .v{font-size:12px;font-weight:800;letter-spacing:.1em;color:var(--gold);text-transform:uppercase}
+  .arch-cover .t{font-size:17px;font-weight:800;line-height:1.2;margin-top:4px}
+  .arch-cover .badge{position:absolute;top:10px;right:10px;background:var(--gold);color:var(--navy);font-size:10px;font-weight:800;padding:3px 8px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
+  .arch-body{padding:12px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .arch-body .d{font-size:12px;color:var(--ink-soft);font-weight:600}
+  .arch-body .theme{font-size:13px;color:var(--ink)}
+  .arch-body .act{margin-top:auto;display:flex;gap:8px;flex-wrap:wrap}
+  .arch-card.disabled .btn{opacity:.5;pointer-events:none}
+
+  /* ---------- Submit ---------- */
+  .embed-wrap{position:relative;background:var(--paper);border:1px solid var(--rule);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .embed-wrap iframe{width:100%;height:900px;border:0;display:block}
+  .embed-fallback{padding:16px 18px;background:#FAF5F8;border-top:1px dashed var(--rule);font-size:13px;color:var(--ink-soft)}
+
+  footer.foot{max-width:var(--maxw);margin:10px auto 0;padding:18px 16px 40px;color:var(--ink-soft);font-size:12px;text-align:center;border-top:1px solid var(--rule)}
+  footer.foot strong{color:var(--berry)}
+
+  .hidden{display:none !important}
+  .note{font-size:12px;color:var(--ink-soft);background:#FAF5F8;border:1px dashed var(--rule);border-radius:8px;padding:8px 10px;margin:.6em 0}
+  ul.tight{margin:.4em 0;padding-left:1.2em}
+  ul.tight li{margin:.25em 0}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="mast-inner mast-grid">
+    <div class="mast-text">
+      <div class="brandline">Keck Medicine of USC · USC Norris Comprehensive Cancer Center · Archived edition</div>
+      <div>
+        <h1><span class="c">C</span>onnecting <span class="n">N</span>urses <span class="s">S</span>ystemwide</h1>
+        <div class="sub">The ambulatory oncology nursing newsletter · with Melinda Mayorga, RN, MSN, CNS</div>
+      </div>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs">
+    <a href="archive.html">← Archive</a>
+    <a href="index.html">Current Issue →</a>
+  </nav>
+</header>
+<main id="top">
+  <div class="issue-head">
+    <span class="vol">Vol. 1 · No. 2</span>
+    <h2>August 2026</h2>
+    <span class="date">Published August 2026</span>
+  </div>
+
+  <!-- 01 COVER -->
+  <section class="block">
+    <div class="kicker">01 · Cover</div>
+    <h3>Put your own mask on first.</h3>
+    <div class="quote" style="margin-top:10px">
+      <div class="age">Overheard Oncology</div>
+      <p>"I have to safeguard my own well-being if I'm going to help anyone else."</p>
+      <p style="margin-top:8px;font-style:normal;font-size:13px;color:#BFD0EC">— Mel, CNS</p>
+    </div>
+    <p class="note">Second issue — a focus on caregiver well-being and empathy.</p>
+  </section>
+
+  <!-- 02 EDITORIAL -->
+  <section class="block">
+    <div class="kicker">02 · From Your CNS</div>
+    <h3>The Need for Mental Health <span style="color:var(--gold)">PPE</span></h3>
+    <div class="blushcard">
+      <p style="margin:0;font-style:italic">"Nurses are experiencing the psychological burdens of care… we need and deserve personal protective mental health equipment for caregivers, right from the start of every campaign in which we engage — no matter how small or how long."</p>
+      <p style="margin:.5em 0 0;font-size:12px;color:var(--blush-ink);font-weight:700">— Lillee Gelinda, Editor-in-Chief, American Nurse Journal (June 2020)</p>
+    </div>
+    <p>I've kept that editorial at my desk for six years. "Mental health PPE" named a familiar companion — my quest to stay joyful, stay engaged with oncology, and sustain long-term job satisfaction. My bottom line: I have to safeguard and prioritize my own well-being if I'm going to help others. Here are a few things that have helped me — some evidence-based, some from my mother, some from colleagues.</p>
+
+    <h4>The toolkit</h4>
+    <details class="acc"><summary>1 · Prayer / centering</summary><div class="body"><p>I take a quiet moment before I walk in — for patience, for gratitude, and to be in the right place at the right time for whoever needs me.</p></div></details>
+    <details class="acc"><summary>2 · Movement "snacks"</summary><div class="body"><p>A short walk after eating, or a flight of stairs between tasks. There's a lot of science on breaking up sitting.</p></div></details>
+    <details class="acc"><summary>3 · Laughter</summary><div class="body"><p>I laugh a ton with my office mate, Jennifer Cannon. The nursing stories get loud — and the effect lasts, smile-inducing and joyful.</p></div></details>
+    <details class="acc"><summary>4 · Preparation</summary><div class="body"><p>Being ready for the work relaxes me. If a better lecture means staying up past my own 10 pm rule, I'll do it. <em>Prior preparation prevents poor performance.</em></p></div></details>
+    <details class="acc"><summary>5 · The 7-minute reset</summary><div class="body"><p>Seven minutes to declutter before bed. Small enough that anyone can do it, big enough to create the clear space we all need. (Still working on my desk.)</p></div></details>
+
+    <div class="poll" style="margin-top:14px">
+      <div class="q">📊 What's in <em>your</em> mental health PPE? <small>Open response — carried into the next issue.</small></div>
+    </div>
+    <div class="sig">
+      <div class="nm"><strong style="color:var(--berry)">Melinda Mayorga</strong> — RN, MSN, CNS, AGCNS-BC, OCN, AMB-BC<br>Clinical Nurse Specialist · Ambulatory Oncology</div>
+    </div>
+    <details class="refs">
+      <summary>Sources</summary>
+      <ol>
+        <li>Reimer-Kirkham &amp; Sharma (2024), <em>Nursing Inquiry</em> — prayer in healthcare.</li>
+        <li>Rafiei et al. (2021), <em>Med Sci Sports Exerc</em> — exercise snacks.</li>
+        <li>Hashimoto et al. (2025), <em>Scientific Reports</em> — 10-min post-glucose walk.</li>
+        <li>Koroglu Kaba &amp; Ozturk (2025), <em>Clinical Nurse Specialist</em> — laughter yoga &amp; mindfulness.</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- 03 PATIENT FOCUS -->
+  <section class="block">
+    <div class="kicker">03 · Patient Focus</div>
+    <h3>BATHE With <span style="color:var(--gold)">Empathy</span></h3>
+    <p class="byline">Guest submission — Denise Medrano, Oncology Clinic Nurse. This reflects Denise's personal perspective.</p>
+    <div class="keypoint">
+      <div class="lbl">💡 Spirit of Inquiry</div>
+      <p style="margin:.3em 0 0">When time is short and the patient is scared, what's the one question that would actually open the door?</p>
+    </div>
+    <div class="grid2" style="margin-top:12px">
+      <div>
+        <div class="quote">
+          <div class="age">after Carl Rogers</div>
+          <p>"Accurate empathy is being with the patient in the here and now — being highly sensitive to their experience."</p>
+        </div>
+        <p style="font-size:14px">To grow, a person needs three things: acceptance, genuineness, and empathy. Empathy reaches far beyond a patient's history, signs, and symptoms.</p>
+        <div class="blushcard"><div class="lbl">Social factors</div><p style="margin:.3em 0 0;font-size:13px">Recognizing societal norms matters for respectful care within a patient's religion and culture.</p></div>
+        <div class="blushcard" style="margin-top:10px"><div class="lbl">Economic factors</div><p style="margin:.3em 0 0;font-size:13px">As disparities rise, consider what a patient is carrying. What economic realities shape their decisions? Empathy starts with understanding where they're coming from.</p></div>
+      </div>
+      <div class="navycard">
+        <h4>The BATHE Technique</h4>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">B — Background:</strong> What's going on in your life?</p>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">A — Affect:</strong> How do you feel about that?</p>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">T — Trouble:</strong> What troubles you most about this?</p>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">H — Handling:</strong> How are you handling it?</p>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">E — Empathy:</strong> "That must be really difficult." (or a similar validating statement)</p>
+        <p style="margin:.6em 0 0;font-size:13px;opacity:.9">It isn't always practical, and time is real — but it's an easy tool to keep in your arsenal and a genuine way to understand the patient.</p>
+      </div>
+    </div>
+    <div class="poll" style="margin-top:14px">
+      <div class="q">📊 Comfort Poll <small>How often do you use a structured empathy tool like BATHE? (1 — Never to 5 — Every visit)</small></div>
+    </div>
+    <details class="refs">
+      <summary>Sources</summary>
+      <ol>
+        <li>Głaz (2015).</li>
+        <li>Leiblum et al. (2008), <em>To BATHE or not to BATHE</em>.</li>
+        <li>Manoranjitham (2024), <em>Empathy and Nursing</em>.</li>
+        <li>Tracy &amp; O'Grady (2019); Stone (2019).</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- 04 CLINICAL CORNER -->
+  <section class="block">
+    <div class="kicker">04 · Clinical Corner</div>
+    <h3>Q&amp;A: <span style="color:var(--gold)">Scrub the Hub</span> + New to Norris</h3>
+    <div class="grid2">
+      <div class="navycard">
+        <h4>Q: How long should I scrub the hub (any IV access site)?</h4>
+        <p style="margin:.4em 0"><strong style="color:var(--gold)">A: 15 seconds.</strong></p>
+        <p style="margin:.4em 0"><strong>Why:</strong> longer decontamination means better decontamination. Scrubbing 15 s with 70% alcohol eliminated colonization on needleless connectors even under high microorganism counts.</p>
+        <p style="margin:.4em 0;font-size:13px;opacity:.9"><strong>From the floor:</strong> timed, direct observation in outpatient infusion consistently shows the 15 seconds is <em>under</em>-estimated.</p>
+        <p style="margin:.4em 0;font-size:13px;opacity:.9"><strong>Tip:</strong> use the room clocks — or a timed song in your head: "One Mississippi, two Mississippi…"</p>
+      </div>
+      <div>
+        <div class="keypoint">
+          <div class="lbl">New to Norris Day Hospital</div>
+          <p style="margin:.3em 0"><strong>Outpatient CAR T-cell infusions</strong> — previously inpatient only.</p>
+          <p style="margin:.3em 0"><strong>Hepatic Artery Infusion (HAI) pump</strong> — new to the outpatient setting.</p>
+          <p style="margin:.3em 0 0;font-size:13px">See the patient-education handouts.</p>
+        </div>
+        <div class="studycard" style="margin-top:12px">
+          <div class="src">Read more</div>
+          <div class="pills">
+            <span class="pill">ONS Ep. 261 — CAR T-Cell Therapy</span>
+            <span class="pill">ONS Huddle Card — HAI Pump</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="blushcard" style="margin-top:12px">
+      <div class="lbl">Policy</div>
+      <p style="margin:.3em 0 0;font-size:13px"><strong>CP3-193</strong> — CVAD Care, Maintenance, Blood Withdrawal &amp; Removal · <strong>CP3-139</strong> — Prevention of CLABSI.</p>
+    </div>
+    <div class="poll" style="margin-top:14px">
+      <div class="q">📊 Practice Poll <small>Be honest — when you last accessed a hub, did you hit the full 15 seconds?</small></div>
+    </div>
+  </section>
+
+  <!-- 05 GROW WITH US -->
+  <section class="block">
+    <div class="kicker">05 · Grow With Us</div>
+    <h3>Oncology Topic: <span style="color:var(--gold)">Chemo Brain</span></h3>
+    <p><strong>Cancer-Related Cognitive Impairment (CRCI) — "Chemo Brain / Brain Fog."</strong> When a patient reports forgetfulness or trouble concentrating during treatment, it may be early CRCI. The domains most affected: <strong>memory, processing speed, attention, and executive function.</strong></p>
+    <p><strong>Mechanism (multifactorial):</strong> neuroinflammation from chemo agents, oxidative stress, mitochondrial dysfunction, blood–brain-barrier disruption, and interference with hippocampal neurogenesis — modified by age, APOE genetics, psychological distress, anemia, and metabolic syndrome.</p>
+    <div class="statrow">
+      <div class="stat"><div class="n">≤75%</div><div class="c">of cancer patients may be affected</div></div>
+      <div class="stat"><div class="n">≤10 yrs</div><div class="c">can persist post-treatment (solid tumors)</div></div>
+      <div class="stat"><div class="n">22%</div><div class="c">of U.S. survivors — women w/ breast cancer most documented</div></div>
+      <div class="stat"><div class="n">4</div><div class="c">cognitive domains most hit</div></div>
+    </div>
+    <div class="keypoint">
+      <div class="lbl">⚠️ Quick screen — ask the patient</div>
+      <ul class="tight" style="margin-top:.4em">
+        <li>Do you forget things more often?</li>
+        <li>Do you get distracted easily?</li>
+        <li>Is it hard to concentrate or stay focused?</li>
+        <li>Does it take you longer to do things?</li>
+        <li>Are the changes affecting your work, social, or family life?</li>
+      </ul>
+    </div>
+    <div class="navycard" style="margin-top:12px">
+      <h4>USC Resource: Outpatient OT for Oncology</h4>
+      <p style="margin:.3em 0">Addresses chemo brain / brain fog. <strong>A provider must place the consult ("OP OT").</strong></p>
+      <p style="margin:.3em 0;font-size:13px">Contact: Yasi Amanat, OTD, OTR/L, CLT · Occupational Therapy · Yasaman.amanat@med.usc.edu · Most insurances approve · Telehealth available.</p>
+    </div>
+    <div class="keypoint" style="margin-top:12px">
+      <div class="lbl">⭐ OCN Study Group — now running</div>
+      <p style="margin:.3em 0 0">Every Saturday, 7:30 am via Teams (began June 20, 2026). Bring the <em>Core Curriculum for Oncology Nursing</em>, 7th ed. Present 2–3 topics. New members welcome.</p>
+    </div>
+    <h4>NCPD Resources</h4>
+    <div class="studycard">
+      <div class="pills">
+        <span class="pill">ONCC Big List of Free CE</span>
+        <span class="pill">Prime Oncology CME</span>
+        <span class="pill">LLS Free CME</span>
+        <span class="pill">Medscape</span>
+        <span class="pill">ONS</span>
+        <span class="pill">Oncology Nursing Podcasts</span>
+        <span class="pill">NCCN Education</span>
+      </div>
+    </div>
+    <details class="refs">
+      <summary>Sources</summary>
+      <ol>
+        <li>ONS — <em>Cognitive Impairment Is Much More Than "Chemo Brain."</em></li>
+        <li>Campbell et al. (2023); Demos-Davies et al. (2024).</li>
+        <li>Franco-Rocha et al. (2023); Haywood et al. (2025); Lange et al. (2019).</li>
+      </ol>
+    </details>
+  </section>
+
+  <!-- 06 FEEDBACK -->
+  <section class="block">
+    <div class="kicker">06 · Your Turn</div>
+    <h3>Tell Us How This <span style="color:var(--gold)">Landed</span></h3>
+    <div class="grid2">
+      <div class="navycard">
+        <h4>You Spoke — Vol. 1 No. 1 landed</h4>
+        <p style="margin:.3em 0;font-size:13px;opacity:.9">15 nurses · 37 visits over the summer</p>
+        <p style="margin:.4em 0">✅ <strong>5 of 6</strong> said the newsletter works as a teaching tool.</p>
+        <p style="margin:.4em 0">✅ <strong>5 of 6</strong> said most of the content fit their practice.</p>
+        <p style="margin:.4em 0">✅ <strong>5 of 6</strong> are likely to change practice because of it (3 very likely, 2 somewhat).</p>
+        <p style="margin:.4em 0">🩹 <strong>Clinical check:</strong> on the port-dressing question, 3 of 5 got it right — the answer is <strong>yes, apply the full dressing</strong> even for a 1–2 hour infusion.</p>
+        <p style="margin:.4em 0">👥 Half from clinic; the rest infusion and rad-onc; experience spread evenly from &lt;5 to 20+ years.</p>
+      </div>
+      <div>
+        <div class="blushcard">
+          <div class="lbl">This issue's quick polls</div>
+          <ul class="tight" style="margin-top:.4em">
+            <li>Most useful section this month?</li>
+            <li>What's in your mental health PPE? (open response)</li>
+            <li>Likely to change practice? (5 of 6 last issue)</li>
+          </ul>
+        </div>
+        <div class="keypoint" style="margin-top:12px">
+          <div class="lbl">💡 Honest read</div>
+          <p style="margin:.3em 0 0;font-size:13px">The OCN Study Group drew a lukewarm response (2 of 6 yes/maybe). Worth asking: is it the topic, the Saturday 7:30 am, or the format?</p>
+        </div>
+      </div>
+    </div>
+    <p class="note">Archived edition — polls and the submission form were live during this issue's run.</p>
+  </section>
+
+</main>
+<footer class="foot">
+  <strong>Connecting Nurses Systemwide</strong> · Keck Medicine of USC — USC Norris Comprehensive Cancer Center<br>
+  Clinical Nurse Specialist, Ambulatory Oncology: Melinda Mayorga, RN, MSN, CNS
+</footer>
+<div id="lb" aria-hidden="true"><span class="x">&times;</span><img alt=""></div>
+<script>
+(function(){var lb=document.getElementById("lb"),im=lb.querySelector("img");
+document.querySelectorAll("figure.fig img").forEach(function(g){g.addEventListener("click",function(){im.src=g.currentSrc||g.src;lb.classList.add("show");});});
+function c(){lb.classList.remove("show");im.src="";}lb.addEventListener("click",c);
+document.addEventListener("keydown",function(e){if(e.key==="Escape")c();});})();
+</script>
+</body>
+</html>
