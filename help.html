@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Use This Site — Connecting Nurses Systemwide</title>
+<style>
+  :root{
+    --berry:#7A1550; --magenta:#E91E8C; --navy:#15294F; --gold:#FFCC2E;
+    --blush:#FBE3EF; --blush-ink:#A3186A; --ink:#20242C; --soft:#55606F;
+    --line:#E7D7E1; --paper:#fff; --wash:#F6EEF3;
+    --font:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:var(--font);color:var(--ink);background:var(--wash);line-height:1.5}
+  .page{max-width:900px;margin:0 auto;background:var(--paper);box-shadow:0 2px 16px rgba(32,16,32,.1)}
+  .mast{background:linear-gradient(135deg,var(--berry),var(--navy));color:#fff;padding:26px 34px;border-bottom:5px solid var(--gold)}
+  .mast .brand{font-size:30px;font-weight:800;letter-spacing:.01em}
+  .mast .brand .g{color:var(--gold)}
+  .mast .kick{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#F4C9DF;font-weight:700;margin-bottom:4px}
+  .mast .sub{font-size:14px;color:#E7B9D4;margin-top:6px}
+  .body{padding:26px 34px 36px}
+  h2{font-size:15px;color:var(--berry);text-transform:uppercase;letter-spacing:.06em;margin:26px 0 10px;border-bottom:2px solid var(--magenta);padding-bottom:5px}
+  h2:first-child{margin-top:0}
+  p{margin:.4em 0}
+  .lead{font-size:16px;color:var(--navy)}
+  ul{margin:.4em 0;padding-left:1.3em}
+  li{margin:.35em 0}
+  .map{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:12px 0}
+  @media(max-width:680px){.map{grid-template-columns:1fr}}
+  .ch{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#fff}
+  .ch .hd{background:var(--navy);color:#fff;font-weight:800;font-size:14px;padding:9px 13px}
+  .ch .bd{padding:11px 13px;font-size:13px;color:var(--soft)}
+  .ch .bd b{color:var(--ink)}
+  .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+  .tab{background:var(--blush);color:var(--blush-ink);border-radius:999px;padding:6px 14px;font-weight:700;font-size:13px}
+  .tab .arrow{color:var(--magenta);margin:0 2px}
+  .row{display:grid;grid-template-columns:150px 1fr;gap:4px 16px;align-items:start;margin:8px 0;font-size:14px}
+  .row .k{font-weight:800;color:var(--navy)}
+  @media(max-width:560px){.row{grid-template-columns:1fr}}
+  .callout{background:#FFF6DB;border-left:5px solid var(--gold);border-radius:10px;padding:13px 16px;margin:12px 0;font-size:14px}
+  .callout b{color:#8A6A00}
+  .steps{counter-reset:s;list-style:none;padding:0}
+  .steps li{counter-increment:s;position:relative;padding-left:40px;margin:.6em 0;font-size:14px}
+  .steps li::before{content:counter(s);position:absolute;left:0;top:-2px;background:var(--magenta);color:#fff;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:13px}
+  .foot{background:var(--wash);border-top:1px solid var(--line);padding:16px 34px;font-size:13px;color:var(--soft)}
+  .foot b{color:var(--berry)}
+  .pill{display:inline-block;background:var(--navy);color:#fff;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+  @media print{body{background:#fff}.page{box-shadow:none;max-width:100%}}
+</style>
+</head>
+<body>
+<div class="page">
+  <header class="mast">
+    <div class="kick">Keck Medicine of USC · USC Norris · How to use this site</div>
+    <div class="brand"><span class="g">C</span>onnecting <span class="g">N</span>urses <span class="g">S</span>ystemwide</div>
+    <div class="sub">Everything you need to read the newsletter, explore past issues, and share your ideas — all in one place.</div>
+  </header>
+
+  <div class="body">
+
+    <h2>What this is</h2>
+    <p class="lead">This is the home of <b>Connecting Nurses Systemwide</b>, the newsletter for ambulatory &amp; infusion oncology nursing. In one place you'll find the current issue, every past edition, and a quick way to pitch a topic, question, or story. Welcome — this space was built for you.</p>
+
+    <h2>Getting in</h2>
+    <p>You're already here, so you're in. If a colleague wants to join, it's a <b>public team</b> — tell them this one line:</p>
+    <p class="callout">💡 <b>“Search <span style="color:var(--berry)">Ambulatory Oncology Nursing</span> in Microsoft Teams and hit Join.”</b> That's the whole sign-up — no approval needed.</p>
+
+    <h2>The layout — 3 channels</h2>
+    <div class="map">
+      <div class="ch"><div class="hd">General</div><div class="bd"><b>Announcements.</b> New issue drops and quick notices. Check here first.</div></div>
+      <div class="ch"><div class="hd">📣 The Newsletter</div><div class="bd"><b>The reading room.</b> The current issue, the archive, and the Home landing — all as tabs across the top.</div></div>
+      <div class="ch"><div class="hd">💬 Floor Talk</div><div class="bd"><b>The open thread.</b> Share a story, a win, or a question. Low-stakes, nurse-to-nurse.</div></div>
+    </div>
+
+    <h2>Inside “📣 The Newsletter” — the tabs</h2>
+    <div class="tabs">
+      <span class="tab">Home</span><span class="arrow">→</span>
+      <span class="tab">Current Issue</span><span class="arrow">→</span>
+      <span class="tab">Archive</span>
+    </div>
+    <div class="row"><span class="k">Home</span><span>A “start here” landing that leads with the current issue and links everywhere else.</span></div>
+    <div class="row"><span class="k">Current Issue</span><span>The latest edition, read right inside Teams — with one-tap polls and an OCN practice question built in. A <b>Submit an idea</b> button and a link to the archive are on the page too.</span></div>
+    <div class="row"><span class="k">Archive</span><span>Every past edition with a quick summary of what's inside — open any one to read the full issue.</span></div>
+
+    <h2>Sharing an idea</h2>
+    <p>See a <span class="pill">Submit an Idea</span> tab in <b>General</b> and <b>Floor Talk</b>, or the Submit button on the issue itself. It's one short form that covers:</p>
+    <ul>
+      <li><b>A topic idea</b> — something you'd love a future issue to cover.</li>
+      <li><b>A clinical question</b> — a drug, device, protocol, or documentation question you've wondered about.</li>
+      <li><b>A story from the floor</b> — a save, a teaching moment, a hard day or a beautiful one.</li>
+      <li><b>An overheard moment</b> — something a patient or nurse said that stuck with you.</li>
+      <li><b>An event, resource, or link</b> — a conference, guideline, podcast, or project worth sharing.</li>
+    </ul>
+    <p>Credit yourself or stay anonymous — your call. The best issues come from the floor.</p>
+
+    <h2>A couple of nice touches</h2>
+    <ul>
+      <li><b>One-tap polls.</b> Answer with a single tap and watch the live tally fill. Your answers help shape what future issues cover.</li>
+      <li><b>OCN practice questions.</b> Pick an answer and get the rationale and reference right away.</li>
+    </ul>
+
+  </div>
+
+  <div class="foot">
+    <b>Connecting Nurses Systemwide</b> · Keck Medicine of USC — USC Norris Comprehensive Cancer Center · Education-only, PHI-free · Questions? Post in <b>General</b>.
+  </div>
+</div>
+</body>
+</html>
